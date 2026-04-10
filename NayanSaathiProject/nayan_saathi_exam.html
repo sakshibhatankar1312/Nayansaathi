@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nayan Saathi - MSCIT Exam Portal</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+  :root {
+    --primary: #005a8e;
+    --primary-dark: #003d63;
+    --accent: #00a0b8;
+    --green: #28a745;
+    --red: #dc3545;
+    --orange: #fd7e14;
+    --yellow: #ffc107;
+    --light-bg: #f0f4f8;
+    --border: #c8d6e0;
+    --text: #1a2a3a;
+    --white: #ffffff;
+    --header-h: 38px;
+    --ns-blue: #0d47a1;
+    --ns-accent: #00bcd4;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Rajdhani', 'Noto Sans Devanagari', sans-serif;
+    background: #dce8f0;
+    color: var(--text);
+    font-size: 13px;
+    user-select: none;
+  }
+
+  /* ── TOP EXAM BAR ── */
+  .exam-topbar {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    color: white;
+    padding: 4px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  .exam-topbar .title { font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+  .exam-topbar .version { opacity: 0.75; font-size: 10px; }
+
+  /* ── MAIN EXAM WINDOW ── */
+  .exam-window {
+    max-width: 900px;
+    margin: 10px auto;
+    background: white;
+    border: 2px solid var(--primary);
+    border-radius: 4px;
+    box-shadow: 0 8px 32px rgba(0,90,142,0.18);
+    overflow: hidden;
+  }
+
+  /* ── CANDIDATE INFO BAR ── */
+  .candidate-bar {
+    background: #e8f0f7;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+  }
+  .candidate-photo {
+    width: 72px;
+    background: #cdd9e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid var(--border);
+    font-size: 32px;
+    padding: 8px;
+  }
+  .candidate-info {
+    padding: 6px 12px;
+    flex: 1;
+  }
+  .candidate-info .name { font-weight: 700; font-size: 14px; color: var(--primary-dark); }
+  .candidate-info .roll { font-size: 11px; color: #555; margin-top: 2px; }
+
+  /* ── SCORE TABLE ── */
+  .score-table-wrap {
+    padding: 4px;
+    border-left: 1px solid var(--border);
+  }
+  .score-table {
+    border-collapse: collapse;
+    font-size: 10px;
+    width: 100%;
+  }
+  .score-table th {
+    background: var(--primary);
+    color: white;
+    padding: 2px 6px;
+    text-align: center;
+    border: 1px solid #4a8ab5;
+    font-weight: 600;
+  }
+  .score-table td {
+    padding: 2px 8px;
+    text-align: center;
+    border: 1px solid var(--border);
+    font-weight: 600;
+  }
+  .score-table tr:nth-child(even) td { background: #f0f8ff; }
+  .score-table .level-red td { background: #ffe0e0; }
+  .score-table .total-row td { background: #e0f0e0; font-weight: 700; }
+
+  /* ── TIMER ── */
+  .timer-box {
+    background: var(--primary-dark);
+    color: white;
+    padding: 8px 14px;
+    text-align: center;
+    min-width: 100px;
+    border-left: 2px solid var(--accent);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .timer-display {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+    color: #7fffbe;
+    letter-spacing: 2px;
+  }
+  .timer-label { font-size: 9px; opacity: 0.7; margin-top: 2px; }
+
+  /* ── CONTROLS BAR ── */
+  .controls-bar {
+    background: #c8dae8;
+    border-bottom: 1px solid var(--border);
+    padding: 4px 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+  .controls-bar label { font-weight: 600; color: var(--primary-dark); }
+  .controls-bar input, .controls-bar select {
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 2px 6px;
+    font-size: 11px;
+    background: white;
+  }
+
+  /* ── SECTION TABS ── */
+  .section-tabs {
+    background: #d8e8f4;
+    border-bottom: 2px solid var(--primary);
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    gap: 4px;
+    overflow-x: auto;
+  }
+  .section-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--primary-dark);
+    padding: 6px 8px;
+    white-space: nowrap;
+  }
+  .section-divider {
+    width: 2px;
+    height: 24px;
+    background: var(--primary);
+    opacity: 0.3;
+  }
+  .q-tab {
+    border: 1px solid var(--primary);
+    background: white;
+    color: var(--primary);
+    padding: 3px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .q-tab:hover { background: var(--accent); color: white; border-color: var(--accent); }
+  .q-tab.active { background: var(--primary); color: white; }
+  .q-tab.answered { background: var(--green); color: white; border-color: var(--green); }
+  .q-tab.current { background: var(--orange); color: white; border-color: var(--orange); }
+
+  /* ── QUESTION PANEL ── */
+  .question-panel {
+    padding: 0;
+    min-height: 320px;
+  }
+
+  .question-block {
+    border-bottom: 1px solid var(--border);
+    padding: 14px 16px;
+  }
+  .question-block:last-child { border-bottom: none; }
+
+  .q-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .q-number {
+    font-weight: 700;
+    color: var(--primary-dark);
+    font-size: 13px;
+    min-width: 80px;
+  }
+  .q-type-badge {
+    background: var(--accent);
+    color: white;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .q-type-badge.practical { background: var(--orange); }
+  .q-type-badge.mcq { background: var(--ns-blue); }
+
+  .q-text {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .q-text-mr { font-family: 'Noto Sans Devanagari', sans-serif; margin-bottom: 2px; }
+  .q-text-en { color: #2a5080; font-style: italic; font-size: 12px; }
+
+  /* MCQ Options */
+  .options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  .option-btn {
+    border: 1.5px solid var(--border);
+    background: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 12px;
+    font-family: 'Rajdhani', 'Noto Sans Devanagari', sans-serif;
+    transition: all 0.15s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .option-btn:hover { border-color: var(--accent); background: #e8f8fa; }
+  .option-btn.selected { border-color: var(--green); background: #e8f5e9; color: #1b5e20; font-weight: 700; }
+  .option-label { font-weight: 700; color: var(--primary); min-width: 18px; }
+
+  /* Start Practical Button */
+  .start-practical-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: white;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 12px;
+    letter-spacing: 0.3px;
+    box-shadow: 0 3px 10px rgba(40,167,69,0.35);
+    transition: all 0.2s;
+    font-family: 'Rajdhani', sans-serif;
+  }
+  .start-practical-btn:hover {
+    background: linear-gradient(135deg, #218838, #17a589);
+    transform: translateY(-1px);
+    box-shadow: 0 5px 14px rgba(40,167,69,0.4);
+  }
+  .start-practical-btn .btn-icon { font-size: 16px; }
+
+  .practical-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    font-size: 11px;
+    color: #555;
+    padding: 4px 10px;
+    border-radius: 12px;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+  }
+  .practical-status.done { background: #e8f5e9; border-color: #a5d6a7; color: #2e7d32; }
+
+  /* ── BOTTOM BAR ── */
+  .bottom-bar {
+    background: #e8f0f7;
+    border-top: 2px solid var(--primary);
+    padding: 8px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .bottom-bar .instruction {
+    font-size: 11px;
+    color: #555;
+    font-style: italic;
+    flex: 1;
+  }
+  .end-exam-btn {
+    background: linear-gradient(135deg, var(--red), #c0392b);
+    color: white;
+    border: none;
+    padding: 7px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 8px rgba(220,53,69,0.3);
+    font-family: 'Rajdhani', sans-serif;
+    transition: all 0.2s;
+  }
+  .end-exam-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(220,53,69,0.4); }
+
+  /* ── NAYAN SAATHI PANEL ── */
+  .ns-panel {
+    position: fixed;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 200px;
+    background: linear-gradient(160deg, var(--ns-blue) 0%, #1565c0 100%);
+    border-radius: 14px;
+    box-shadow: 0 8px 32px rgba(13,71,161,0.45);
+    color: white;
+    padding: 14px 12px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .ns-header {
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 8px;
+  }
+  .ns-logo { font-size: 28px; margin-bottom: 2px; }
+  .ns-title { font-size: 15px; font-weight: 700; letter-spacing: 1px; }
+  .ns-subtitle { font-size: 9px; opacity: 0.7; }
+
+  .ns-status {
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 10px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .ns-status .status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #7fffbe;
+    margin-right: 4px;
+    animation: pulse 1.2s infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .ns-btn {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.15s;
+    font-family: 'Rajdhani', sans-serif;
+    letter-spacing: 0.3px;
+  }
+  .ns-btn:hover { background: rgba(255,255,255,0.28); transform: scale(1.02); }
+  .ns-btn.active { background: var(--ns-accent); border-color: var(--ns-accent); }
+  .ns-btn .key {
+    display: inline-block;
+    background: rgba(0,0,0,0.25);
+    border-radius: 3px;
+    padding: 0px 5px;
+    font-size: 10px;
+    margin-left: 4px;
+  }
+
+  .ns-speech-bubble {
+    background: rgba(0,188,212,0.2);
+    border: 1px solid var(--ns-accent);
+    border-radius: 8px;
+    padding: 7px 9px;
+    font-size: 10px;
+    line-height: 1.5;
+    min-height: 40px;
+    font-style: italic;
+  }
+
+  .ns-controls-label {
+    font-size: 9px;
+    opacity: 0.6;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* ── RESULT MODAL ── */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,30,0.6);
+    z-index: 200;
+    align-items: center;
+    justify-content: center;
+  }
+  .modal-overlay.show { display: flex; }
+  .modal-box {
+    background: white;
+    border-radius: 12px;
+    padding: 30px 36px;
+    max-width: 440px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  .modal-box h2 { color: var(--primary-dark); font-size: 20px; margin-bottom: 10px; }
+  .score-display { font-size: 48px; font-weight: 700; color: var(--green); margin: 10px 0; }
+  .score-sub { color: #555; font-size: 13px; margin-bottom: 20px; }
+  .modal-close-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'Rajdhani', sans-serif;
+  }
+
+  /* ── PRACTICAL TASK OVERLAY ── */
+  .task-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    z-index: 150;
+    align-items: center;
+    justify-content: center;
+  }
+  .task-overlay.show { display: flex; }
+  .task-box {
+    background: white;
+    border-radius: 10px;
+    max-width: 520px;
+    width: 92%;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+  .task-box-header {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: white;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .task-box-header h3 { font-size: 15px; font-weight: 700; }
+  .task-box-body { padding: 20px; }
+  .task-instruction { font-size: 14px; line-height: 1.7; margin-bottom: 16px; color: var(--text); }
+  .task-steps { list-style: none; }
+  .task-steps li {
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    background: #f0f8ff;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+    color: #1a3a5a;
+  }
+  .task-steps li strong { color: var(--primary); }
+  .task-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+  }
+  .task-done-btn {
+    flex: 1;
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13px;
+    font-family: 'Rajdhani', sans-serif;
+  }
+  .task-skip-btn {
+    background: #eee;
+    color: #555;
+    border: 1px solid #ccc;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    font-family: 'Rajdhani', sans-serif;
+  }
+
+  /* SCROLLABLE QUESTION AREA */
+  .questions-scroll {
+    max-height: 420px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+  }
+  .questions-scroll::-webkit-scrollbar { width: 5px; }
+  .questions-scroll::-webkit-scrollbar-track { background: #f0f0f0; }
+  .questions-scroll::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+
+  /* SPEAKING ANIMATION */
+  @keyframes speakPulse {
+    0%,100% { box-shadow: 0 0 0 0 rgba(0,188,212,0.5); }
+    50% { box-shadow: 0 0 0 8px rgba(0,188,212,0); }
+  }
+  .speaking { animation: speakPulse 0.8s infinite; }
+
+  /* Highlight current question */
+  .question-block.highlight {
+    background: #fffde7;
+    border-left: 4px solid var(--orange);
+  }
+
+  .logo-bar {
+    background: linear-gradient(90deg, var(--primary-dark) 0%, var(--primary) 60%, var(--accent) 100%);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 14px;
+    color: white;
+  }
+  .logo-bar .app-name { font-size: 17px; font-weight: 700; letter-spacing: 1px; }
+  .logo-bar .app-sub { font-size: 10px; opacity: 0.75; }
+  .logo-icon { font-size: 24px; }
+
+  .nayan-tag {
+    margin-left: auto;
+    background: var(--ns-accent);
+    color: var(--ns-blue);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     LOGO BAR
+══════════════════════════════════════════ -->
+<div class="logo-bar">
+  <div class="logo-icon">👁️</div>
+  <div>
+    <div class="app-name">NAYAN SAATHI — MSCIT EXAM</div>
+    <div class="app-sub">Accessible Exam Platform for Visually Impaired Students</div>
+  </div>
+  <div class="nayan-tag">🔊 VOICE ENABLED</div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     EXAM WINDOW
+══════════════════════════════════════════ -->
+<div class="exam-window">
+
+  <!-- TOP BAR -->
+  <div class="exam-topbar">
+    <div>
+      <span class="title">BIT OFFICE TRAINER</span>
+      <span class="version"> [ Version 16.07.02.01 ] — Online Exam </span>
+    </div>
+    <div>🟢 LIVE EXAM SESSION</div>
+  </div>
+
+  <!-- CANDIDATE + SCORE + TIMER -->
+  <div class="candidate-bar">
+    <div class="candidate-photo">🧑</div>
+    <div class="candidate-info">
+      <div class="name">Candidate 1</div>
+      <div class="roll">अनुक्रमांक नंबर: <strong>12345671</strong></div>
+      <div class="roll" style="margin-top:4px; color:#005a8e; font-size:10px;">
+        🔊 Nayan Saathi Active — Press <kbd style="background:#eee;border:1px solid #bbb;padding:0 4px;border-radius:2px;font-size:10px;">R</kbd> to Repeat &nbsp;
+        <kbd style="background:#eee;border:1px solid #bbb;padding:0 4px;border-radius:2px;font-size:10px;">N</kbd> Next &nbsp;
+        <kbd style="background:#eee;border:1px solid #bbb;padding:0 4px;border-radius:2px;font-size:10px;">B</kbd> Back
+      </div>
+    </div>
+
+    <div class="score-table-wrap">
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th>Questions</th><th>Total</th><th>Attempt</th><th>Remaining</th>
+            <th style="border-left:2px solid #4a8ab5">Total</th><th>Attempt</th><th>Remaining</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Level-1</td><td>6</td><td id="l1a">0</td><td id="l1r">6</td>
+              <td style="border-left:2px solid var(--border)">14</td><td>0</td><td>14</td></tr>
+          <tr><td>Level-2</td><td>6</td><td id="l2a">0</td><td id="l2r">6</td>
+              <td style="border-left:2px solid var(--border)">14</td><td>0</td><td>14</td></tr>
+          <tr class="level-red"><td style="background:#e53935;color:white;font-weight:700">Level-3</td>
+              <td>3</td><td id="l3a">0</td><td id="l3r">3</td>
+              <td style="border-left:2px solid var(--border)">7</td><td>0</td><td>7</td></tr>
+          <tr class="total-row"><td>Total</td><td>15</td><td id="ta">0</td><td id="tr_">15</td>
+              <td style="border-left:2px solid var(--border)">35</td><td>0</td><td>35</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="timer-box">
+      <div class="timer-display" id="timer">00:59:59</div>
+      <div class="timer-label">hh:mm:ss remaining</div>
+      <div style="font-size:9px;margin-top:4px;opacity:0.6">⏱ EXAM TIMER</div>
+    </div>
+  </div>
+
+  <!-- CONTROLS -->
+  <div class="controls-bar">
+    <label>परीक्षा गुण: 50 (सेकंदी: 1 गुण: 1)</label>
+    <span style="margin-left:auto; color:#555;">प्रात्यक्षिक अंकांसाठी सूचना पहा:</span>
+    <strong style="color:var(--primary-dark)">14</strong>
+  </div>
+
+  <!-- LEVEL TABS -->
+  <div class="section-tabs">
+    <div class="section-label">स्तर 1: सुगम स्तर</div>
+    <div class="section-divider"></div>
+    <div class="section-label">स्तर 2: मध्यम स्तर</div>
+    <div class="section-divider"></div>
+    <div class="section-label">स्तर 3: कठीण स्तर</div>
+  </div>
+
+  <!-- PRACTICAL SECTION TABS -->
+  <div class="section-tabs" style="background:#dceefb; padding:4px 8px;">
+    <div class="section-label" style="color:var(--orange); font-weight:700">स्तर 2: प्रात्यक्षिक प्रश्न</div>
+    <div class="section-divider"></div>
+    <div id="qtabs" style="display:flex;gap:4px;flex-wrap:wrap;">
+      <!-- tabs generated by JS -->
+    </div>
+  </div>
+
+  <!-- QUESTIONS SCROLL AREA -->
+  <div class="questions-scroll" id="questionsArea">
+    <!-- questions generated by JS -->
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="bottom-bar">
+    <div class="instruction">
+      📢 सूचना: प्रश्न सुरू करण्यासाठी "<strong>Click Here To Start Practical Test For This Question</strong>" वर क्लिक करा | Nayan Saathi: <kbd>R</kbd>=Repeat <kbd>N</kbd>=Next <kbd>B</kbd>=Back <kbd>1-4</kbd>=Answer
+    </div>
+    <button class="end-exam-btn" onclick="endExam()">END EXAMINATION</button>
+  </div>
+
+</div><!-- /.exam-window -->
+
+
+<!-- ══════════════════════════════════════════
+     NAYAN SAATHI FLOATING PANEL
+══════════════════════════════════════════ -->
+<div class="ns-panel" id="nsPanel">
+  <div class="ns-header">
+    <div class="ns-logo">👁️</div>
+    <div class="ns-title">नयन साथी</div>
+    <div class="ns-subtitle">Voice Assistant Active</div>
+  </div>
+
+  <div class="ns-status">
+    <span class="status-dot"></span>
+    <span id="nsStatusText">Ready</span>
+  </div>
+
+  <div class="ns-speech-bubble" id="nsSpeech">
+    Welcome to Nayan Saathi. Press R to hear the current question.
+  </div>
+
+  <div class="ns-controls-label">Keyboard Controls</div>
+
+  <button class="ns-btn" onclick="readCurrentQuestion()">🔊 Read Question <span class="key">R</span></button>
+  <button class="ns-btn" onclick="readOptions()">📋 Read Options <span class="key">O</span></button>
+  <button class="ns-btn" onclick="nextQuestion()">➡ Next Question <span class="key">N</span></button>
+  <button class="ns-btn" onclick="prevQuestion()">⬅ Prev Question <span class="key">B</span></button>
+  <button class="ns-btn" id="startPracticalNS" onclick="startCurrentPractical()">▶ Start Practical <span class="key">T</span></button>
+
+  <div style="font-size:9px; opacity:0.6; text-align:center; line-height:1.5;">
+    1–4: Select MCQ Answer<br>ESC: End Exam
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     PRACTICAL TASK OVERLAY
+══════════════════════════════════════════ -->
+<div class="task-overlay" id="taskOverlay">
+  <div class="task-box">
+    <div class="task-box-header">
+      <h3 id="taskTitle">Practical Task</h3>
+      <button onclick="closeTask()" style="background:rgba(255,255,255,0.2);border:none;color:white;font-size:18px;cursor:pointer;border-radius:4px;padding:0 6px;">✕</button>
+    </div>
+    <div class="task-box-body">
+      <div class="task-instruction" id="taskInstruction"></div>
+      <ul class="task-steps" id="taskSteps"></ul>
+      <div class="task-actions">
+        <button class="task-done-btn" onclick="markPracticalDone()">✅ Done — Mark Complete</button>
+        <button class="task-skip-btn" onclick="closeTask()">Skip</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     RESULT MODAL
+══════════════════════════════════════════ -->
+<div class="modal-overlay" id="resultModal">
+  <div class="modal-box">
+    <h2>🎓 Exam Complete</h2>
+    <div class="score-display" id="finalScore">0</div>
+    <div class="score-sub" id="finalSub">Questions Answered</div>
+    <div id="resultBreakdown" style="text-align:left;margin:14px 0;font-size:12px;"></div>
+    <button class="modal-close-btn" onclick="document.getElementById('resultModal').classList.remove('show')">Close</button>
+  </div>
+</div>
+
+
+<script>
+// ══════════════════════════════════════════
+// QUESTION BANK — Real MSCIT Practical & MCQ
+// ══════════════════════════════════════════
+const QUESTIONS = [
+  // ── PRACTICAL QUESTIONS ─────────────────────────────────────────
+  {
+    id: 1, type: 'practical', level: 2,
+    mr: "दिलेल्या फोल्डर मध्ये 'MyAlbum.rar' फाईल शोधा. 'Send to' ऑप्शनचा वापर करून, ती फाईल 'Documents' फोल्डर मध्ये पाठवा.",
+    en: "Locate 'MyAlbum.rar' file in the given folder. Using 'Send To' option, send this file to the 'Documents' folder.",
+    steps: [
+      "Step 1: Press <strong>Windows + E</strong> to open File Explorer.",
+      "Step 2: Navigate to the given folder using arrow keys.",
+      "Step 3: Find <strong>MyAlbum.rar</strong> — press M to jump to it.",
+      "Step 4: Press <strong>Shift + F10</strong> to open right-click menu.",
+      "Step 5: Press <strong>S</strong> to select 'Send To'.",
+      "Step 6: Press <strong>D</strong> to select 'Documents' folder.",
+      "Step 7: Press <strong>Enter</strong> to confirm."
+    ]
+  },
+  {
+    id: 2, type: 'practical', level: 2,
+    mr: "दिलेल्या डॉक्युमेंटमधून वॉटरमार्क काढून टाका.",
+    en: "Remove watermark from the given document.",
+    steps: [
+      "Step 1: The Word document is already open.",
+      "Step 2: Press <strong>Alt</strong> to access the ribbon menu.",
+      "Step 3: Press <strong>D</strong> for the Design tab.",
+      "Step 4: Press <strong>W</strong> for Watermark option.",
+      "Step 5: Press <strong>R</strong> to select 'Remove Watermark'.",
+      "Step 6: Press <strong>Ctrl + S</strong> to save the document."
+    ]
+  },
+  {
+    id: 3, type: 'practical', level: 2,
+    mr: "तुमच्या संगणकावर उपलब्ध असलेल्या विनामूल्य टूल मधून 7-Zip आवृत्ती 1.3.1.21 संगणकावर आणि तेथे लॉगिन करा तेव्हा 1.3.1.21",
+    en: "Install 7-Zip software version 1.3.1.21 from the available folder on your computer.",
+    steps: [
+      "Step 1: Press <strong>Windows + E</strong> to open File Explorer.",
+      "Step 2: Navigate to the software folder.",
+      "Step 3: Find the <strong>7-Zip installer</strong> file.",
+      "Step 4: Press <strong>Enter</strong> to run the installer.",
+      "Step 5: Follow the installation steps using <strong>Tab</strong> and <strong>Enter</strong>.",
+      "Step 6: Press <strong>Alt + F4</strong> to close the installer when done."
+    ]
+  },
+  {
+    id: 4, type: 'practical', level: 2,
+    mr: "दिलेल्या Excel शीटमधील दुसऱ्या रकान्यातील मजकूर ठळक (Bold) करा आणि मध्यभागी (Center) करा.",
+    en: "In the given Excel sheet, Bold and Center the text in the second column.",
+    steps: [
+      "Step 1: The Excel file is already open. Press <strong>Ctrl + Home</strong> to go to cell A1.",
+      "Step 2: Press <strong>Tab</strong> to move to column B (second column).",
+      "Step 3: Press <strong>Ctrl + Space</strong> to select the entire column.",
+      "Step 4: Press <strong>Ctrl + B</strong> to make it Bold.",
+      "Step 5: Press <strong>Ctrl + E</strong> to Center align the text.",
+      "Step 6: Press <strong>Ctrl + S</strong> to save."
+    ]
+  },
+  {
+    id: 5, type: 'practical', level: 2,
+    mr: "दिलेल्या Word डॉक्युमेंटमध्ये दुसऱ्या परिच्छेदाचा फॉन्ट साइझ 16 करा आणि रंग लाल करा.",
+    en: "In the given Word document, change the font size of the second paragraph to 16 and set color to Red.",
+    steps: [
+      "Step 1: The Word document is open. Press <strong>Ctrl + Home</strong>.",
+      "Step 2: Press <strong>Ctrl + Down Arrow</strong> to move to the second paragraph.",
+      "Step 3: Press <strong>Shift + Ctrl + Down Arrow</strong> to select the paragraph.",
+      "Step 4: Press <strong>Alt + H</strong> then <strong>FS</strong> — type <strong>16</strong> and press Enter for font size.",
+      "Step 5: Press <strong>Alt + H</strong> then <strong>FC</strong> to open font color menu.",
+      "Step 6: Select <strong>Red</strong> using arrow keys and press Enter.",
+      "Step 7: Press <strong>Ctrl + S</strong> to save."
+    ]
+  },
+  {
+    id: 6, type: 'practical', level: 2,
+    mr: "दिलेल्या फोल्डरमध्ये 'MyReport' नावाचा नवीन फोल्डर तयार करा.",
+    en: "Create a new folder named 'MyReport' in the given folder.",
+    steps: [
+      "Step 1: Press <strong>Windows + E</strong> to open File Explorer.",
+      "Step 2: Navigate to the given folder location.",
+      "Step 3: Press <strong>Ctrl + Shift + N</strong> to create a new folder.",
+      "Step 4: Type <strong>MyReport</strong> as the folder name.",
+      "Step 5: Press <strong>Enter</strong> to confirm."
+    ]
+  },
+  {
+    id: 7, type: 'practical', level: 3,
+    mr: "दिलेल्या PowerPoint प्रेझेंटेशनमध्ये दुसऱ्या स्लाइडला 'Fade' ट्रांझिशन इफेक्ट लावा.",
+    en: "Apply 'Fade' transition effect to the second slide in the given PowerPoint presentation.",
+    steps: [
+      "Step 1: The PowerPoint file is open. Press <strong>Ctrl + Home</strong>.",
+      "Step 2: Press <strong>Down Arrow</strong> in slide panel to go to slide 2.",
+      "Step 3: Press <strong>Alt</strong> to access the ribbon.",
+      "Step 4: Press <strong>K</strong> to go to the Transitions tab.",
+      "Step 5: Use <strong>Tab</strong> to navigate to 'Fade' in the transition gallery.",
+      "Step 6: Press <strong>Enter</strong> to apply the Fade transition.",
+      "Step 7: Press <strong>Ctrl + S</strong> to save."
+    ]
+  },
+
+  // ── MCQ QUESTIONS ─────────────────────────────────────────────
+  {
+    id: 8, type: 'mcq', level: 1,
+    mr: "MS-Word मध्ये एखाद्या मजकुराची प्रत (Copy) तयार करण्यासाठी कोणती शॉर्टकट की वापरतात?",
+    en: "Which shortcut key is used to Copy text in MS-Word?",
+    options: ['Ctrl + C', 'Ctrl + V', 'Ctrl + X', 'Ctrl + Z'],
+    correct: 0
+  },
+  {
+    id: 9, type: 'mcq', level: 1,
+    mr: "MS-Excel मध्ये सेलमधील मजकूर मध्यभागी आणण्यासाठी कोणती शॉर्टकट की वापरतात?",
+    en: "Which shortcut key is used to Center align text in MS-Excel?",
+    options: ['Ctrl + L', 'Ctrl + E', 'Ctrl + R', 'Ctrl + J'],
+    correct: 1
+  },
+  {
+    id: 10, type: 'mcq', level: 1,
+    mr: "फाईल सेव्ह करण्यासाठी कोणती शॉर्टकट की वापरतात?",
+    en: "Which shortcut key is used to Save a file?",
+    options: ['Ctrl + P', 'Ctrl + N', 'Ctrl + S', 'Ctrl + O'],
+    correct: 2
+  },
+  {
+    id: 11, type: 'mcq', level: 1,
+    mr: "इंटरनेटवर माहिती शोधण्यासाठी कोणत्या प्रोग्रामचा वापर केला जातो?",
+    en: "Which program is used to search information on the Internet?",
+    options: ['MS-Word', 'Web Browser', 'MS-Excel', 'Paint'],
+    correct: 1
+  },
+  {
+    id: 12, type: 'mcq', level: 2,
+    mr: "MS-Word मध्ये नवीन डॉक्युमेंट उघडण्यासाठी कोणती शॉर्टकट की वापरतात?",
+    en: "Which shortcut key is used to open a New Document in MS-Word?",
+    options: ['Ctrl + O', 'Ctrl + N', 'Ctrl + W', 'Ctrl + F'],
+    correct: 1
+  },
+  {
+    id: 13, type: 'mcq', level: 2,
+    mr: "खालीलपैकी कोणता ऑपरेटिंग सिस्टम आहे?",
+    en: "Which of the following is an Operating System?",
+    options: ['MS-Word', 'Windows 10', 'MS-Excel', 'Google Chrome'],
+    correct: 1
+  },
+  {
+    id: 14, type: 'mcq', level: 2,
+    mr: "Email पाठवण्यासाठी कोणती सेवा वापरली जाते?",
+    en: "Which service is used to send an Email?",
+    options: ['FTP', 'HTTP', 'SMTP', 'TCP'],
+    correct: 2
+  },
+  {
+    id: 15, type: 'mcq', level: 3,
+    mr: "MS-Excel मध्ये SUM फंक्शनचा वापर कशासाठी केला जातो?",
+    en: "What is the SUM function used for in MS-Excel?",
+    options: ['मजकूर जोडण्यासाठी', 'संख्यांची बेरीज करण्यासाठी', 'सेल रंग बदलण्यासाठी', 'चार्ट तयार करण्यासाठी'],
+    correct: 1
+  },
+];
+
+// ══════════════════════════════════════════
+// STATE
+// ══════════════════════════════════════════
+let currentQ    = 0;
+let answers     = {};       // { questionIndex: answerIndex }
+let practicalDone = {};     // { questionIndex: true }
+let timerSecs   = 3599;
+let timerInt    = null;
+let isSpeaking  = false;
+let currentTaskQ = null;
+
+// ══════════════════════════════════════════
+// SPEECH
+// ══════════════════════════════════════════
+const synth = window.speechSynthesis;
+
+function speak(text, onDone) {
+  synth.cancel();
+  document.getElementById('nsSpeech').textContent = text;
+  document.getElementById('nsStatusText').textContent = 'Speaking...';
+  const utt = new SpeechSynthesisUtterance(text);
+  utt.lang = 'mr-IN';
+  utt.rate = 0.88;
+  utt.onend = () => {
+    document.getElementById('nsStatusText').textContent = 'Ready';
+    if (onDone) onDone();
+  };
+  synth.speak(utt);
+}
+
+function speakEn(text, onDone) {
+  synth.cancel();
+  document.getElementById('nsSpeech').textContent = text;
+  document.getElementById('nsStatusText').textContent = 'Speaking...';
+  const utt = new SpeechSynthesisUtterance(text);
+  utt.lang = 'en-IN';
+  utt.rate = 0.88;
+  utt.onend = () => {
+    document.getElementById('nsStatusText').textContent = 'Ready';
+    if (onDone) onDone();
+  };
+  synth.speak(utt);
+}
+
+function speakBilingual(mrText, enText) {
+  synth.cancel();
+  document.getElementById('nsSpeech').textContent = mrText + ' | ' + enText;
+  const utt1 = new SpeechSynthesisUtterance(mrText);
+  utt1.lang = 'mr-IN'; utt1.rate = 0.88;
+  const utt2 = new SpeechSynthesisUtterance(enText);
+  utt2.lang = 'en-IN'; utt2.rate = 0.88;
+  utt2.onend = () => { document.getElementById('nsStatusText').textContent = 'Ready'; };
+  document.getElementById('nsStatusText').textContent = 'Speaking...';
+  synth.speak(utt1);
+  synth.speak(utt2);
+}
+
+// ══════════════════════════════════════════
+// RENDER
+// ══════════════════════════════════════════
+function render() {
+  renderTabs();
+  renderQuestions();
+  scrollToCurrentQ();
+}
+
+function renderTabs() {
+  const container = document.getElementById('qtabs');
+  container.innerHTML = '';
+  QUESTIONS.forEach((q, i) => {
+    const tab = document.createElement('button');
+    tab.className = 'q-tab' +
+      (i === currentQ ? ' current' : '') +
+      (answers[i] !== undefined || practicalDone[i] ? ' answered' : '');
+    tab.textContent = 'G' + (i + 1);
+    tab.onclick = () => { currentQ = i; render(); readCurrentQuestion(); };
+    container.appendChild(tab);
+  });
+}
+
+function renderQuestions() {
+  const area = document.getElementById('questionsArea');
+  area.innerHTML = '';
+
+  QUESTIONS.forEach((q, i) => {
+    const block = document.createElement('div');
+    block.className = 'question-block' + (i === currentQ ? ' highlight' : '');
+    block.id = 'qblock_' + i;
+
+    const typeBadge = q.type === 'practical'
+      ? '<span class="q-type-badge practical">PRACTICAL</span>'
+      : '<span class="q-type-badge mcq">MCQ</span>';
+
+    let content = `
+      <div class="q-header">
+        <div class="q-number">Question ${i + 1}:</div>
+        ${typeBadge}
+        <span style="font-size:10px;color:#888;margin-left:auto">Level ${q.level}</span>
+      </div>
+      <div class="q-text q-text-mr">${q.mr}</div>
+      <div class="q-text q-text-en">${q.en}</div>
+    `;
+
+    if (q.type === 'practical') {
+      const done = practicalDone[i];
+      content += `
+        <button class="start-practical-btn" onclick="startPractical(${i})">
+          <span class="btn-icon">▶</span>
+          Click Here To Start Practical Test For This Question
+        </button>
+        <div class="practical-status ${done ? 'done' : ''}" id="pstatus_${i}">
+          ${done ? '✅ Completed' : '⏳ Not Started'}
+        </div>
+      `;
+    } else {
+      // MCQ
+      const sel = answers[i];
+      content += '<div class="options-grid">';
+      q.options.forEach((opt, oi) => {
+        const label = ['अ', 'ब', 'क', 'ड'][oi];
+        const isSelected = sel === oi;
+        content += `
+          <button class="option-btn ${isSelected ? 'selected' : ''}"
+                  onclick="selectAnswer(${i}, ${oi})">
+            <span class="option-label">${label})</span> ${opt}
+          </button>
+        `;
+      });
+      content += '</div>';
+    }
+
+    block.innerHTML = content;
+    area.appendChild(block);
+  });
+
+  updateScoreDisplay();
+}
+
+function scrollToCurrentQ() {
+  const el = document.getElementById('qblock_' + currentQ);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+// ══════════════════════════════════════════
+// ANSWER SELECTION
+// ══════════════════════════════════════════
+function selectAnswer(qIdx, optIdx) {
+  answers[qIdx] = optIdx;
+  updateScoreDisplay();
+  render();
+  const q = QUESTIONS[qIdx];
+  const labels = ['A', 'B', 'C', 'D'];
+  speakEn(`Option ${labels[optIdx]} selected: ${q.options[optIdx]}`);
+}
+
+function updateScoreDisplay() {
+  const answered = Object.keys(answers).length + Object.keys(practicalDone).length;
+  document.getElementById('ta').textContent = answered;
+  document.getElementById('tr_').textContent = QUESTIONS.length - answered;
+}
+
+// ══════════════════════════════════════════
+// NAYAN SAATHI ACTIONS
+// ══════════════════════════════════════════
+function readCurrentQuestion() {
+  const q = QUESTIONS[currentQ];
+  const prefix = `Question ${currentQ + 1}. ${q.type === 'practical' ? 'Practical task.' : 'Multiple choice question.'}`;
+  speakBilingual(q.mr, q.en);
+}
+
+function readOptions() {
+  const q = QUESTIONS[currentQ];
+  if (q.type !== 'mcq') {
+    speakEn('This is a practical question. Press T to start the task.');
+    return;
+  }
+  const text = q.options.map((o, i) => ['A','B','C','D'][i] + '. ' + o).join('. ');
+  speakEn('Options are: ' + text);
+}
+
+function nextQuestion() {
+  if (currentQ < QUESTIONS.length - 1) {
+    currentQ++;
+    render();
+    setTimeout(readCurrentQuestion, 400);
+  } else {
+    speakEn('This is the last question.');
+  }
+}
+
+function prevQuestion() {
+  if (currentQ > 0) {
+    currentQ--;
+    render();
+    setTimeout(readCurrentQuestion, 400);
+  } else {
+    speakEn('This is the first question.');
+  }
+}
+
+function startCurrentPractical() {
+  startPractical(currentQ);
+}
+
+// ══════════════════════════════════════════
+// PRACTICAL TASK
+// ══════════════════════════════════════════
+function startPractical(qIdx) {
+  const q = QUESTIONS[qIdx];
+  if (q.type !== 'practical') {
+    speakEn('This is a multiple choice question, not a practical task.');
+    return;
+  }
+  currentTaskQ = qIdx;
+  document.getElementById('taskTitle').textContent = `Practical Task — Question ${qIdx + 1}`;
+  document.getElementById('taskInstruction').innerHTML =
+    `<strong>${q.mr}</strong><br><em style="color:#555">${q.en}</em>`;
+
+  const stepsEl = document.getElementById('taskSteps');
+  stepsEl.innerHTML = '';
+  q.steps.forEach((s, si) => {
+    const li = document.createElement('li');
+    li.innerHTML = s;
+    stepsEl.appendChild(li);
+  });
+
+  document.getElementById('taskOverlay').classList.add('show');
+
+  // Read instructions aloud
+  speakEn('Practical task started. ' + q.en + '. I will guide you step by step.', () => {
+    let stepIdx = 0;
+    function readStep() {
+      if (stepIdx < q.steps.length) {
+        const plain = q.steps[stepIdx].replace(/<[^>]+>/g, '');
+        speakEn(plain, () => {
+          stepIdx++;
+          setTimeout(readStep, 800);
+        });
+      }
+    }
+    setTimeout(readStep, 500);
+  });
+}
+
+function markPracticalDone() {
+  if (currentTaskQ !== null) {
+    practicalDone[currentTaskQ] = true;
+    document.getElementById('pstatus_' + currentTaskQ).className = 'practical-status done';
+    document.getElementById('pstatus_' + currentTaskQ).textContent = '✅ Completed';
+    closeTask();
+    updateScoreDisplay();
+    render();
+    speakEn('Well done! Practical task marked as complete. Press N for next question.');
+  }
+}
+
+function closeTask() {
+  document.getElementById('taskOverlay').classList.remove('show');
+  synth.cancel();
+}
+
+// ══════════════════════════════════════════
+// TIMER
+// ══════════════════════════════════════════
+function startTimer() {
+  timerInt = setInterval(() => {
+    timerSecs--;
+    if (timerSecs <= 0) { clearInterval(timerInt); speakEn('Time is up! Please submit your exam.'); }
+    updateTimerDisplay();
+
+    // Time alerts
+    const mins = Math.floor(timerSecs / 60);
+    const secs = timerSecs % 60;
+    if (secs === 0) {
+      if (mins === 30) speakEn('30 minutes remaining.');
+      else if (mins === 15) speakEn('15 minutes remaining.');
+      else if (mins === 10) speakEn('10 minutes remaining.');
+      else if (mins === 5) speakEn('5 minutes remaining.');
+      else if (mins === 1) speakEn('Only 1 minute remaining. Please review your answers.');
+    }
+  }, 1000);
+}
+
+function updateTimerDisplay() {
+  const h = Math.floor(timerSecs / 3600);
+  const m = Math.floor((timerSecs % 3600) / 60);
+  const s = timerSecs % 60;
+  document.getElementById('timer').textContent =
+    String(h).padStart(2,'0') + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+}
+
+// ══════════════════════════════════════════
+// END EXAM
+// ══════════════════════════════════════════
+function endExam() {
+  clearInterval(timerInt);
+  synth.cancel();
+
+  const mcqAnswered = Object.keys(answers).length;
+  const practicalAnswered = Object.keys(practicalDone).length;
+  const total = mcqAnswered + practicalAnswered;
+
+  let mcqScore = 0;
+  Object.entries(answers).forEach(([idx, ans]) => {
+    if (QUESTIONS[idx].correct === ans) mcqScore++;
+  });
+
+  document.getElementById('finalScore').textContent = total;
+  document.getElementById('finalSub').textContent = `out of ${QUESTIONS.length} questions attempted`;
+  document.getElementById('resultBreakdown').innerHTML = `
+    <div style="padding:8px;background:#f0f8ff;border-radius:6px;margin-bottom:6px">
+      📝 MCQ Attempted: <strong>${mcqAnswered}</strong> | Correct: <strong>${mcqScore}</strong>
+    </div>
+    <div style="padding:8px;background:#f0fff4;border-radius:6px">
+      🖥️ Practical Completed: <strong>${practicalAnswered}</strong>
+    </div>
+  `;
+  document.getElementById('resultModal').classList.add('show');
+  speakEn(`Exam finished. You answered ${total} out of ${QUESTIONS.length} questions. MCQ correct answers: ${mcqScore}. Practical tasks completed: ${practicalAnswered}. Thank you.`);
+}
+
+// ══════════════════════════════════════════
+// KEYBOARD CONTROLS
+// ══════════════════════════════════════════
+document.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'INPUT') return;
+
+  switch(e.key.toLowerCase()) {
+    case 'r': readCurrentQuestion(); break;
+    case 'o': readOptions(); break;
+    case 'n': nextQuestion(); break;
+    case 'b': prevQuestion(); break;
+    case 't': startCurrentPractical(); break;
+    case '1': selectAnswerByKey(0); break;
+    case '2': selectAnswerByKey(1); break;
+    case '3': selectAnswerByKey(2); break;
+    case '4': selectAnswerByKey(3); break;
+    case 'escape': endExam(); break;
+  }
+});
+
+function selectAnswerByKey(idx) {
+  const q = QUESTIONS[currentQ];
+  if (q.type === 'mcq' && idx < q.options.length) {
+    selectAnswer(currentQ, idx);
+  }
+}
+
+// ══════════════════════════════════════════
+// INIT
+// ══════════════════════════════════════════
+window.onload = () => {
+  render();
+  startTimer();
+  setTimeout(() => {
+    speakEn('Welcome to Nayan Saathi. MSCIT Exam has started. You have 60 minutes. Press R to hear the current question. Press N for next question. Press T to start a practical task.');
+  }, 800);
+};
+</script>
+</body>
+</html>

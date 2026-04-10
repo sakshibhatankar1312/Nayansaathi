@@ -1,0 +1,514 @@
+2026-04-10 02:56:41,433 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 02:56:41,433 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 02:56:41,588 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 02:56:41,588 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 02:56:41,613 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 02:56:41,613 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 02:56:41,617 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 02:56:42,937 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 02:56:42,937 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 02:56:43,060 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 02:56:43,060 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 02:56:43,078 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 02:56:43,078 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 02:57:25,409 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "GET / HTTP/1.1" 200 -
+2026-04-10 02:57:25,444 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/bootstrap.min.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:25,644 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/font-awesome.min.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:25,746 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/animate.min.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:25,746 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/owl.carousel.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:25,746 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/owl.transitions.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:25,746 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/prettyPhoto.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:25,756 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/main.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:25,957 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:25] "[33mGET /css/responsive.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,056 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/bitooficetrainer.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,059 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/jquery.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,062 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/home.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,066 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/1.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,071 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/2.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,272 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/3.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,411 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/mousescroll.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,412 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/owl.carousel.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,415 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/bootstrap.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,420 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/smoothscroll.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,427 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/jquery.prettyPhoto.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,591 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/jquery.isotope.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,726 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/jquery.inview.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,727 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/wow.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,730 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /js/main.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,737 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/main-feature.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,744 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/portfolio/S1.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:26,907 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:26] "[33mGET /images/portfolio/S2.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,041 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S3.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,044 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S4.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,044 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S5.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,049 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S6.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,057 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S7.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,221 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S8.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,357 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S9.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,358 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S10.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,360 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S11.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,361 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S12.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,375 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S13.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,539 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S14.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,670 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S15.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,671 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S16.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,674 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/portfolio/S17.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:27,988 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:27] "[33mGET /images/bitlogo.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:35,559 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:35] "GET / HTTP/1.1" 200 -
+2026-04-10 02:57:35,871 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:35] "[33mGET /css/bootstrap.min.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:35,891 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:35] "[33mGET /css/font-awesome.min.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:35,894 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:35] "[33mGET /css/prettyPhoto.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:35,895 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:35] "[33mGET /css/animate.min.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:35,898 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:35] "[33mGET /css/owl.carousel.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:35,904 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:35] "[33mGET /css/owl.transitions.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,189 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /css/main.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,205 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /css/responsive.css HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,206 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/jquery.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,210 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /images/bitooficetrainer.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,218 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /images/home.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,226 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /images/1.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,503 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /images/2.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,526 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /images/3.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,527 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/bootstrap.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,530 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/owl.carousel.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,536 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/mousescroll.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,542 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/smoothscroll.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,821 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/jquery.prettyPhoto.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,836 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/jquery.isotope.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,840 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/jquery.inview.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,844 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/wow.min.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,851 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /js/main.js HTTP/1.1[0m" 404 -
+2026-04-10 02:57:36,856 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:36] "[33mGET /images/main-feature.png HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,136 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S1.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,161 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S2.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,165 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S3.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,167 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S4.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,172 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S5.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,179 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S6.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,455 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S7.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,474 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S8.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,480 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S9.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,484 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S10.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,490 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S11.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,494 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S12.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,765 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S13.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,787 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S14.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,793 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S15.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,796 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S16.gif HTTP/1.1[0m" 404 -
+2026-04-10 02:57:37,796 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 02:57:37] "[33mGET /images/portfolio/S17.gif HTTP/1.1[0m" 404 -
+2026-04-10 03:07:55,417 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:07:55,626 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:07:57,177 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:07:57,185 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:07:57,309 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:07:57,309 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:07:57,326 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:07:57,336 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:08:24,183 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:08:29,335 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:08:30,585 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:08:30,585 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:08:30,742 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:08:30,742 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:08:30,754 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:08:30,765 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:09:53,015 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:09:53,169 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:09:54,119 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:09:54,119 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:09:54,244 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:09:54,244 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:09:54,252 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:09:54,263 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:11:51,336 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:11:51,336 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:11:51,452 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:11:51,452 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:11:51,485 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 03:11:51,487 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 03:11:51,487 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:11:52,516 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:11:52,516 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:11:52,636 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:11:52,636 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:11:52,657 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:11:52,659 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:12:49,758 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:12:49,758 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:12:49,904 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:12:49,904 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:12:49,948 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 03:12:49,948 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 03:12:49,948 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:12:50,964 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:12:50,964 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:12:51,101 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:12:51,101 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:12:51,116 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:12:51,116 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:13:46,859 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:13:46,864 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:13:46,870 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:13:47,071 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:13:47,071 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:13:47,085 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:13:48,881 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:13:48,881 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:13:48,919 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:13:48,920 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:13:48,920 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:13:48,920 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:13:49,086 - __main__ - INFO - ================================================================================
+2026-04-10 03:13:49,086 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:13:49,086 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:13:49,086 - __main__ - INFO - ================================================================================
+2026-04-10 03:13:49,104 - __main__ - INFO - ================================================================================
+2026-04-10 03:13:49,104 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:13:49,104 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:13:49,106 - __main__ - INFO - ================================================================================
+2026-04-10 03:13:49,106 - __main__ - INFO - ================================================================================
+2026-04-10 03:13:49,107 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:13:49,108 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:13:49,108 - __main__ - INFO - ================================================================================
+2026-04-10 03:13:49,110 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:13:49,115 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:13:49,126 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:13:49,126 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:13:49,132 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:13:49,137 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:14:04,409 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:14:04,664 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:14:04,664 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\NayanSaathiProject\\app.py', reloading
+2026-04-10 03:14:04,828 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:14:06,020 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:14:06,020 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:14:06,126 - __main__ - INFO - ================================================================================
+2026-04-10 03:14:06,126 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:14:06,126 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:14:06,126 - __main__ - INFO - ================================================================================
+2026-04-10 03:14:06,143 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:14:06,143 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:14:09,601 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:14:09,844 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:14:10,963 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:14:10,963 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:14:11,099 - __main__ - INFO - ================================================================================
+2026-04-10 03:14:11,099 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:14:11,099 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:14:11,099 - __main__ - INFO - ================================================================================
+2026-04-10 03:14:11,114 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:14:11,122 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:14:11,217 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:14:11,218 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:14:11,343 - __main__ - INFO - ================================================================================
+2026-04-10 03:14:11,343 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:14:11,343 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:14:11,343 - __main__ - INFO - ================================================================================
+2026-04-10 03:14:11,345 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:14:11,362 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:15:07,988 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:15:07,988 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:15:08,095 - __main__ - INFO - ================================================================================
+2026-04-10 03:15:08,095 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:15:08,095 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:15:08,095 - __main__ - INFO - ================================================================================
+2026-04-10 03:15:08,131 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 03:15:08,131 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 03:15:08,131 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 03:15:09,316 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 03:15:09,316 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 03:15:09,429 - __main__ - INFO - ================================================================================
+2026-04-10 03:15:09,429 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 03:15:09,429 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 03:15:09,429 - __main__ - INFO - ================================================================================
+2026-04-10 03:15:09,452 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 03:15:09,452 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 03:15:37,454 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:15:37] "GET / HTTP/1.1" 200 -
+2026-04-10 03:15:38,436 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:15:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-10 03:15:59,307 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 03:15:59] "GET / HTTP/1.1" 200 -
+2026-04-10 03:15:59,866 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 03:15:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-10 03:16:06,596 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 03:16:06] "GET /exam HTTP/1.1" 200 -
+2026-04-10 03:24:08,221 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:24:08] "GET /practical_exam HTTP/1.1" 200 -
+2026-04-10 03:24:25,527 - __main__ - INFO - Listening...
+2026-04-10 03:24:30,119 - __main__ - INFO - Recognized: navigate to the
+2026-04-10 03:24:30,222 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:24:30] "POST /listen HTTP/1.1" 200 -
+2026-04-10 03:24:33,264 - __main__ - INFO - Listening...
+2026-04-10 03:24:36,596 - __main__ - INFO - Recognized: open view menu
+2026-04-10 03:24:36,717 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:24:36] "POST /listen HTTP/1.1" 200 -
+2026-04-10 03:24:45,609 - __main__ - INFO - Listening...
+2026-04-10 03:24:48,039 - __main__ - INFO - Recognized: select line
+2026-04-10 03:24:48,131 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:24:48] "POST /listen HTTP/1.1" 200 -
+2026-04-10 03:24:50,107 - __main__ - INFO - Listening...
+2026-04-10 03:24:53,150 - __main__ - INFO - Recognized: select line 2
+2026-04-10 03:24:53,287 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:24:53] "POST /listen HTTP/1.1" 200 -
+2026-04-10 03:24:58,590 - __main__ - INFO - Listening...
+2026-04-10 03:25:02,502 - __main__ - INFO - Recognized: apply bold formatting
+2026-04-10 03:25:02,628 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:25:02] "POST /listen HTTP/1.1" 200 -
+2026-04-10 03:25:02,636 - __main__ - INFO - Result saved: exam_results\Unknown_1775771702.json
+2026-04-10 03:25:02,814 - __main__ - INFO - Screenshot saved: screenshots\exam_end_Unknown.png
+2026-04-10 03:25:02,818 - __main__ - INFO - Exam ended for Unknown
+2026-04-10 03:25:02,829 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:25:02] "POST /end_exam HTTP/1.1" 200 -
+2026-04-10 03:25:05,877 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:25:05] "GET / HTTP/1.1" 200 -
+2026-04-10 03:36:37,282 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:36:37] "GET / HTTP/1.1" 200 -
+2026-04-10 03:40:11,820 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 03:40:11] "GET / HTTP/1.1" 200 -
+2026-04-10 12:11:38,726 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 12:11:38,726 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 12:11:38,991 - __main__ - INFO - ================================================================================
+2026-04-10 12:11:38,991 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 12:11:38,991 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 12:11:38,991 - __main__ - INFO - ================================================================================
+2026-04-10 12:11:39,027 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 12:11:39,027 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 12:11:39,027 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 12:11:39,958 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 12:11:39,958 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 12:11:40,067 - __main__ - INFO - ================================================================================
+2026-04-10 12:11:40,067 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 12:11:40,067 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 12:11:40,067 - __main__ - INFO - ================================================================================
+2026-04-10 12:11:40,069 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 12:11:40,085 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 12:11:44,803 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 12:11:44] "GET / HTTP/1.1" 200 -
+2026-04-10 12:11:45,159 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 12:11:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-10 12:11:50,147 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 12:11:50] "GET /exam HTTP/1.1" 200 -
+2026-04-10 12:11:53,507 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 12:11:53] "GET / HTTP/1.1" 200 -
+2026-04-10 12:13:12,866 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 12:13:12] "GET / HTTP/1.1" 200 -
+2026-04-10 13:09:21,573 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:09:21,589 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:09:21,858 - __main__ - INFO - ================================================================================
+2026-04-10 13:09:21,858 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:09:21,858 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:09:21,858 - __main__ - INFO - ================================================================================
+2026-04-10 13:09:21,896 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 13:09:21,896 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 13:09:21,896 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:09:23,151 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:09:23,151 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:09:23,242 - __main__ - INFO - ================================================================================
+2026-04-10 13:09:23,242 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:09:23,242 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:09:23,257 - __main__ - INFO - ================================================================================
+2026-04-10 13:09:23,268 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 13:09:23,271 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 13:10:06,278 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:10:06] "GET / HTTP/1.1" 200 -
+2026-04-10 13:10:06,625 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:10:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-10 13:10:50,296 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\speech_recognition\\exceptions.py', reloading
+2026-04-10 13:10:50,541 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:10:51,706 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:10:51,709 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:10:51,816 - __main__ - INFO - ================================================================================
+2026-04-10 13:10:51,816 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:10:51,816 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:10:51,816 - __main__ - INFO - ================================================================================
+2026-04-10 13:10:51,829 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 13:10:51,832 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 13:10:55,290 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\gtts\\tokenizer\\tests\\test_pre_processors.py', reloading
+2026-04-10 13:10:55,516 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:10:56,727 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:10:56,727 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:10:56,821 - __main__ - INFO - ================================================================================
+2026-04-10 13:10:56,821 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:10:56,821 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:10:56,821 - __main__ - INFO - ================================================================================
+2026-04-10 13:10:56,839 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 13:10:56,842 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 13:11:05,473 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\docx\\oxml\\shared.py', reloading
+2026-04-10 13:11:05,691 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:11:06,786 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:11:06,786 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:11:06,890 - __main__ - INFO - ================================================================================
+2026-04-10 13:11:06,890 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:11:06,890 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:11:06,890 - __main__ - INFO - ================================================================================
+2026-04-10 13:11:06,915 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 13:11:06,917 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 13:11:25,478 - werkzeug - INFO -  * Detected change in 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\cv2\\config.py', reloading
+2026-04-10 13:11:25,705 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:35:54,754 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:35:54,754 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:35:54,866 - __main__ - INFO - ================================================================================
+2026-04-10 13:35:54,866 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:35:54,866 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:35:54,866 - __main__ - INFO - ================================================================================
+2026-04-10 13:35:54,881 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 13:35:54,881 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 13:35:54,882 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:35:55,950 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:35:55,950 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:35:56,034 - __main__ - INFO - ================================================================================
+2026-04-10 13:35:56,034 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:35:56,034 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:35:56,034 - __main__ - INFO - ================================================================================
+2026-04-10 13:35:56,052 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 13:35:56,054 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 13:36:54,493 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:36:54] "GET / HTTP/1.1" 200 -
+2026-04-10 13:36:58,729 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:36:58] "GET /exam HTTP/1.1" 200 -
+2026-04-10 13:37:28,141 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:37:28] "GET / HTTP/1.1" 200 -
+2026-04-10 13:47:08,666 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:47:08,666 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:47:08,771 - __main__ - INFO - ================================================================================
+2026-04-10 13:47:08,771 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:47:08,771 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:47:08,771 - __main__ - INFO - ================================================================================
+2026-04-10 13:47:08,786 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 13:47:08,786 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 13:47:08,788 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:47:09,862 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:47:09,863 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:47:09,955 - __main__ - INFO - ================================================================================
+2026-04-10 13:47:09,955 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:47:09,955 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:47:09,955 - __main__ - INFO - ================================================================================
+2026-04-10 13:47:09,955 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 13:47:09,965 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 13:47:24,746 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:47:24] "GET / HTTP/1.1" 200 -
+2026-04-10 13:47:28,334 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:47:28] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:47:37,047 - __main__ - INFO - Listening...
+2026-04-10 13:47:39,547 - __main__ - WARNING - Could not understand audio
+2026-04-10 13:47:39,649 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:47:39] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:47:44,651 - __main__ - INFO - Listening...
+2026-04-10 13:47:47,660 - __main__ - INFO - Recognized: select option one
+2026-04-10 13:47:47,761 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:47:47] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:47:51,098 - __main__ - INFO - Listening...
+2026-04-10 13:47:54,363 - __main__ - INFO - Recognized: select number
+2026-04-10 13:47:54,441 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:47:54] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:47:58,443 - __main__ - INFO - Listening...
+2026-04-10 13:48:01,239 - __main__ - WARNING - Could not understand audio
+2026-04-10 13:48:01,338 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:48:01] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:48:10,810 - __main__ - INFO - Listening...
+2026-04-10 13:48:15,083 - __main__ - INFO - Recognized: option number 4
+2026-04-10 13:48:15,184 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:48:15] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:48:23,065 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:48:23] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:48:27,517 - __main__ - INFO - Listening...
+2026-04-10 13:48:33,311 - __main__ - INFO - Recognized: option number 1
+2026-04-10 13:48:33,437 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:48:33] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:48:55,328 - __main__ - INFO - Listening...
+2026-04-10 13:48:59,635 - __main__ - INFO - Recognized: option number 1
+2026-04-10 13:48:59,752 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:48:59] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:49:08,704 - __main__ - INFO - Listening...
+2026-04-10 13:49:11,832 - __main__ - INFO - Recognized: option 1
+2026-04-10 13:49:11,924 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:49:11] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:49:19,471 - __main__ - INFO - Listening...
+2026-04-10 13:49:23,327 - __main__ - INFO - Recognized: option number 4
+2026-04-10 13:49:23,428 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:49:23] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:49:26,313 - __main__ - INFO - Listening...
+2026-04-10 13:49:30,523 - __main__ - INFO - Recognized: four option number 4
+2026-04-10 13:49:30,608 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:49:30] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:50:13,771 - __main__ - INFO - Listening...
+2026-04-10 13:50:16,954 - __main__ - INFO - Recognized: option number 4
+2026-04-10 13:50:17,058 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:50:17] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:51:07,732 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:51:07] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:51:11,513 - __main__ - INFO - Listening...
+2026-04-10 13:51:15,819 - __main__ - INFO - Recognized: select option number 4
+2026-04-10 13:51:15,930 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:51:15] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:51:21,106 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:51:21] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:51:24,172 - __main__ - INFO - Listening...
+2026-04-10 13:51:28,118 - __main__ - INFO - Recognized: select option number 1
+2026-04-10 13:51:28,241 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:51:28] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:51:31,554 - __main__ - INFO - Listening...
+2026-04-10 13:51:34,915 - __main__ - INFO - Recognized: option
+2026-04-10 13:51:35,041 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:51:35] "POST /listen HTTP/1.1" 200 -
+2026-04-10 13:52:53,557 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:52:53] "GET /exam HTTP/1.1" 200 -
+2026-04-10 13:52:58,914 - __main__ - ERROR - Error creating exam session: ExamSession.__init__() got an unexpected keyword argument 'student_id'
+2026-04-10 13:52:58,919 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:52:58] "[31m[1mPOST /api/create-exam-session HTTP/1.1[0m" 400 -
+2026-04-10 13:57:21,511 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:57:21,511 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:57:21,606 - __main__ - INFO - ================================================================================
+2026-04-10 13:57:21,606 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:57:21,606 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:57:21,606 - __main__ - INFO - ================================================================================
+2026-04-10 13:57:21,627 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 13:57:21,627 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 13:57:21,627 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 13:57:22,747 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 13:57:22,747 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 13:57:22,851 - __main__ - INFO - ================================================================================
+2026-04-10 13:57:22,851 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 13:57:22,851 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 13:57:22,851 - __main__ - INFO - ================================================================================
+2026-04-10 13:57:22,855 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 13:57:22,862 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 13:57:30,513 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:57:30] "GET / HTTP/1.1" 200 -
+2026-04-10 13:58:06,663 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:58:06] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:58:34,886 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:58:34] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:58:49,184 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:58:49] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:58:57,465 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:58:57] "GET / HTTP/1.1" 200 -
+2026-04-10 13:59:00,958 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 13:59:00] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 13:59:13,894 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 13:59:13] "GET /practical_exam HTTP/1.1" 200 -
+2026-04-10 14:01:19,108 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 14:01:19] "GET / HTTP/1.1" 200 -
+2026-04-10 14:01:21,700 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 14:01:21] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 14:02:34,481 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 14:02:34] "GET / HTTP/1.1" 200 -
+2026-04-10 14:02:36,395 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 14:02:36] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 14:02:49,264 - __main__ - INFO - Listening...
+2026-04-10 14:02:55,521 - __main__ - INFO - Recognized: resorption 1
+2026-04-10 14:02:55,606 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 14:02:55] "POST /listen HTTP/1.1" 200 -
+2026-04-10 14:08:45,198 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 14:08:45,198 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 14:08:45,298 - __main__ - INFO - ================================================================================
+2026-04-10 14:08:45,298 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 14:08:45,298 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 14:08:45,298 - __main__ - INFO - ================================================================================
+2026-04-10 14:08:45,318 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 14:08:45,318 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 14:08:45,319 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 14:08:46,498 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 14:08:46,498 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 14:08:46,617 - __main__ - INFO - ================================================================================
+2026-04-10 14:08:46,617 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 14:08:46,617 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 14:08:46,618 - __main__ - INFO - ================================================================================
+2026-04-10 14:08:46,620 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 14:08:46,635 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 14:09:47,740 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 14:09:47,740 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 14:09:47,845 - __main__ - INFO - ================================================================================
+2026-04-10 14:09:47,845 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 14:09:47,845 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 14:09:47,845 - __main__ - INFO - ================================================================================
+2026-04-10 14:09:47,862 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.136:5000
+2026-04-10 14:09:47,862 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-10 14:09:47,862 - werkzeug - INFO -  * Restarting with stat
+2026-04-10 14:09:48,979 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\anush\\AppData\\Roaming\\Python\\Python312\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-10 14:09:48,979 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\anush\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2026-04-10 14:09:49,087 - __main__ - INFO - ================================================================================
+2026-04-10 14:09:49,087 - __main__ - INFO - Starting Nayan Saathi Examination Platform
+2026-04-10 14:09:49,087 - __main__ - INFO - Professional Application for Visually Impaired Students
+2026-04-10 14:09:49,087 - __main__ - INFO - ================================================================================
+2026-04-10 14:09:49,094 - werkzeug - WARNING -  * Debugger is active!
+2026-04-10 14:09:49,094 - werkzeug - INFO -  * Debugger PIN: 130-601-289
+2026-04-10 14:09:54,266 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 14:09:54] "GET / HTTP/1.1" 200 -
+2026-04-10 14:09:57,191 - werkzeug - INFO - 192.168.0.136 - - [10/Apr/2026 14:09:57] "GET /theory_exam HTTP/1.1" 200 -
+2026-04-10 14:11:26,313 - werkzeug - INFO - 127.0.0.1 - - [10/Apr/2026 14:11:26] "GET /exam HTTP/1.1" 200 -

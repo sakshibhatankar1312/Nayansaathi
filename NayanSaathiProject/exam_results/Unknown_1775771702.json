@@ -1,0 +1,15 @@
+{
+  "student_name": "Unknown",
+  "exam_mode": "theory",
+  "language": "english",
+  "start_time": "2026-04-10T03:25:02.635672",
+  "end_time": "2026-04-10T03:25:02.635672",
+  "total_duration_minutes": 0.0,
+  "answers": {
+    "view_menu": "completed",
+    "line_selection": "line_2",
+    "formatting": "bold"
+  },
+  "errors": [],
+  "help_requests": []
+}
